@@ -1,0 +1,24 @@
+# .warpfix.yaml for Joussour GAS & Radar
+review:
+  profile: assertive
+  auto_review: true
+  path_instructions:
+    - glob: "GAS_Master_All_In_One.js"
+      instruction: "Ensure Google Apps Script quotas and service calls are handled correctly"
+    - glob: "radar.py"
+      instruction: "Verify data parsing and Composio integrations"
+  ignore_paths:
+    - "*.png"
+    - "*.webp"
+
+repair:
+  auto_fix: true
+  min_confidence: 60
+
+analysis:
+  dead_code: true
+  security_scan: true
+  predictive_ci: true
+
+chat:
+  enabled: true
